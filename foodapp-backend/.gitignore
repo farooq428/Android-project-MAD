@@ -1,0 +1,248 @@
+
+# =====================================================
+# GENERAL / OPERATING SYSTEM
+# =====================================================
+
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+ehthumbs.db
+
+# =====================================================
+# IDEs / EDITORS
+# =====================================================
+
+.idea/
+.vscode/
+*.iml
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# =====================================================
+# ANDROID / KOTLIN / ANDROID STUDIO
+# =====================================================
+
+# Gradle
+.gradle/
+**/.gradle/
+.gradle-cache/
+build/
+**/build/
+
+# Android Studio
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+.navigation/
+
+# Generated Android files
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.hprof
+*.prof
+*.trace
+*.log
+
+# Kotlin
+*.kotlin_module
+.kotlin/
+
+# Generated sources
+generated/
+**/generated/
+
+# Android test results
+test-results/
+**/test-results/
+lint-results*.html
+lint-results*.xml
+lint-results*.txt
+reports/
+**/reports/
+
+# Signing keys and certificates
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+
+# Android profiling
+*.hprof
+*.prof
+
+# =====================================================
+# GRADLE
+# =====================================================
+
+gradle-app.setting
+.gradletasknamecache
+gradle/wrapper/gradle-wrapper.jar.backup
+
+# =====================================================
+# NODE.JS / BACKEND
+# =====================================================
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+**/dist/
+build/
+**/build/
+out/
+**/out/
+
+# Package managers
+.npm/
+.pnpm-store/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/install-state.gz
+.pnp.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime files
+*.pid
+*.pid.lock
+*.seed
+*.tgz
+
+# Logs
+logs/
+**/logs/
+*.log
+
+# Coverage
+coverage/
+**/coverage/
+.nyc_output/
+
+# Cache
+.cache/
+**/.cache/
+.parcel-cache/
+.turbo/
+.eslintcache
+.stylelintcache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.tsbuildinfo
+
+# Framework-specific output
+.next/
+.nuxt/
+.output/
+.svelte-kit/
+.vercel/
+.netlify/
+.angular/
+.serverless/
+.webpack/
+.vite/
+
+# =====================================================
+# ENVIRONMENT VARIABLES / SECRETS
+# =====================================================
+
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Secret/configuration files
+secrets/
+credentials/
+*.secret
+service-account*.json
+firebase-adminsdk*.json
+
+# =====================================================
+# DATABASE / LOCAL DATA
+# =====================================================
+
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.mdb
+
+# =====================================================
+# TESTING / DEBUGGING
+# =====================================================
+
+playwright-report/
+test-results/
+.nock/
+*.test.log
+*.spec.log
+
+# =====================================================
+# TEMPORARY FILES
+# =====================================================
+
+tmp/
+temp/
+.tmp/
+*.tmp
+*.bak
+*.old
+*.orig
+*.rej
+
+# =====================================================
+# DOCKER / LOCAL DEVELOPMENT
+# =====================================================
+
+docker-compose.override.yml
+*.local.yml
+*.local.yaml
+
+# =====================================================
+# BACKUP FILES
+# =====================================================
+
+*.backup
+*.dump
+*.bak
+
+# =====================================================
+# GENERATED DOCUMENTATION
+# =====================================================
+
+docs/_build/
+site/
+
+# =====================================================
+# MISCELLANEOUS
+# =====================================================
+
+.DS_Store
+*.swp
+*.swo

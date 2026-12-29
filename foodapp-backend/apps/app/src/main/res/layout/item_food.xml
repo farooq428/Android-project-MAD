@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="15dp"
+    android:background="@drawable/bg_card"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvFoodIcon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🍔"
+        android:textSize="42sp" />
+
+    <TextView
+        android:id="@+id/tvFoodName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Food Name"
+        android:textColor="#202939"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvFoodSeller"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Seller: Pizza House"
+        android:textColor="#667085"
+        android:textSize="13sp" />
+
+    <TextView
+        android:id="@+id/tvFoodDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Delicious food description"
+        android:textColor="#667085"
+        android:textSize="13sp" />
+
+    <TextView
+        android:id="@+id/tvFoodPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Rs. 0"
+        android:textColor="#FF7043"
+        android:textSize="17sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnAddToCart"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#FF7043"
+        android:text="ADD TO CART"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>
